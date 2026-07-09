@@ -1,0 +1,14 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.read_csv("students.csv")
+
+print("First 5 rows:\n", data.head())
+
+print("\nAverage Math Score:", data['math score'].mean())
+
+plt.bar(data['gender'], data['math score'])
+plt.title("Math Score by Gender")
+plt.xlabel("Gender")
+plt.ylabel("Math Score")
+plt.show()
